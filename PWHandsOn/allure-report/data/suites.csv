@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3645","get started link","Salesforce-Sonata","2026-12-06","passed","2026-12-06","","example.spec.ts","",""
+"","11590","has title","Salesforce-Sonata","2026-12-06","passed","2026-12-06","","example.spec.ts","",""
+"","11725","user is able to login to app test","Salesforce-Sonata","2026-12-06","failed","2026-12-06","","TC01_VerifyLoginFunctionality.spec.ts","",""
+"","10639","login page title test","Salesforce-Sonata","2026-12-06","passed","2026-12-06","","TC01_VerifyLoginFunctionality.spec.ts","",""
